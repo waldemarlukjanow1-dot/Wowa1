@@ -7,6 +7,7 @@
 - Videos für das Creator-Rewards-Programm müssen **länger als 60 Sekunden** sein.
 - Untertitel Wort für Wort, Soundeffekte, Einblendungen passend zum Gesprochenen.
 - Sprache der Inhalte: Deutsch.
+- **Jedes Video bekommt eine NEUE Beschreibung mit ANDEREN Hashtags** – nie dieselbe Beschreibung oder dieselbe Hashtag-Kombination wiederholen. Bisher genutzte Beschreibungen in `HASHTAGS.md` nachsehen und dort ergänzen.
 
 ## Serie „Käsemann wird reich“
 - Käsemann: Käsestick-Figur mit roter Kappe, gelber Warnweste, blauer „Käsemann“-Verpackung, roten Sneakern.
